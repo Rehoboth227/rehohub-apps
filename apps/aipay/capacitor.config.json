@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehohub.aipay",
+  "appName": "AiPay",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FFFFFF"
+  },
+  "ios": {
+    "backgroundColor": "#FFFFFF",
+    "contentInset": "never"
+  },
+  "plugins": {}
+}

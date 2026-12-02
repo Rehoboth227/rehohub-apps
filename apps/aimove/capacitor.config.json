@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehohub.aimove",
+  "appName": "AiMove",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FFFFFF"
+  },
+  "ios": {
+    "backgroundColor": "#FFFFFF",
+    "contentInset": "never"
+  },
+  "plugins": {}
+}

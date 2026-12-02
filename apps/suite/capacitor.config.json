@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehohub.suite",
+  "appName": "Rehohub Suite",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FFFFFF"
+  },
+  "ios": {
+    "backgroundColor": "#FFFFFF",
+    "contentInset": "never"
+  },
+  "plugins": {}
+}

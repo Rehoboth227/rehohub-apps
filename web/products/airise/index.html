@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AiRise | Sign in to the platform</title>
+    <meta
+      name="description"
+      content="Sign in or create your free account to start the AiRise employability programme: courses, assessments and certificates."
+    />
+    <meta name="theme-color" content="#0d2357" />
+    <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #0d2357;
+        --navy-3: #081740;
+        --gold: #d4a12a;
+        --gold-2: #f0c35a;
+        --ink: #0d1b3a;
+        --mute: #5b6478;
+        --line: #e3e7ef;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Poppins, system-ui, sans-serif;
+        color: var(--ink);
+        background: #f5f6fa;
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: minmax(320px, 0.9fr) 1.1fr;
+      }
+      .art {
+        background: radial-gradient(700px 500px at 100% 0%, rgba(212, 161, 42, 0.25), transparent 60%),
+          linear-gradient(160deg, var(--navy-3), var(--navy));
+        color: #fff;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 28px;
+      }
+      .art img {
+        width: 150px;
+        height: auto;
+      }
+      .art h1 {
+        font-size: clamp(28px, 3.2vw, 42px);
+        line-height: 1.12;
+        margin: 0 0 12px;
+      }
+      .art h1 span {
+        color: var(--gold-2);
+      }
+      .art p {
+        color: #cdd6ee;
+        margin: 0;
+        max-width: 30em;
+      }
+      .art ul {
+        list-style: none;
+        padding: 0;
+        margin: 18px 0 0;
+        display: grid;
+        gap: 8px;
+        color: #e6ebf7;
+      }
+      .art li::before {
+        content: "✓";
+        color: var(--gold-2);
+        font-weight: 700;
+        margin-right: 10px;
+      }
+      .art small,
+      .art small a {
+        color: #cdd6ee;
+      }
+      main {
+        display: grid;
+        place-items: center;
+        padding: 40px 24px;
+      }
+      .box {
+        width: 100%;
+        max-width: 440px;
+        display: grid;
+        gap: 14px;
+      }
+      .box h2 {
+        font-size: 28px;
+        margin: 0;
+      }
+      .box p {
+        margin: 0;
+        color: var(--mute);
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 50px;
+        border-radius: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 0;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .btn--gold {
+        background: var(--gold);
+        color: var(--navy-3);
+      }
+      .btn--navy {
+        background: var(--navy);
+        color: #fff;
+      }
+      .btn--line {
+        background: #fff;
+        color: var(--navy);
+        border: 1.5px solid var(--line);
+      }
+      .btn:focus-visible,
+      a:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 2px;
+      }
+      .or {
+        text-align: center;
+        color: var(--mute);
+        font-size: 14px;
+      }
+      .note {
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: #fff7e0;
+        color: #6b4b00;
+        font-size: 14px;
+      }
+      .links {
+        font-size: 14px;
+        color: var(--mute);
+        text-align: center;
+      }
+      .links a {
+        color: var(--navy);
+        font-weight: 600;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 860px) {
+        body {
+          grid-template-columns: 1fr;
+        }
+        .art {
+          padding: 24px 20px;
+        }
+        .art .hide-sm {
+          display: none;
+        }
+      }
+    </style>
+    <link rel="manifest" href="../../manifest.json" />
+    <link rel="apple-touch-icon" href="../../assets/img/app/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Rehohub" />
+    <script src="../../assets/js/rh-app.js" defer></script>
+  </head>
+  <body>
+    <aside class="art">
+      <a href="../../index.html" aria-label="Rehohub home"
+        ><img src="../../assets/img/airise/logo-light.png" alt="AiRise" width="700" height="686"
+      /></a>
+      <div>
+        <h1>Learn. Grow. <span>Lead.</span></h1>
+        <p>
+          Your employability journey: nine courses, practice quizzes, assessments and certificates employers can check.
+        </p>
+        <ul class="hide-sm">
+          <li>Learn at your own pace</li>
+          <li>See your result straight away</li>
+          <li>Join the talent pool for job opportunities</li>
+        </ul>
+      </div>
+      <small class="hide-sm"
+        >A Rehohub product · <a href="../../services/rheti/index.html">About the programme</a></small
+      >
+    </aside>
+    <main id="main">
+      <div class="box" data-box>
+        <h2>Welcome to AiRise</h2>
+        <p>Checking your account…</p>
+      </div>
+    </main>
+    <script src="../../assets/js/rh-auth.js"></script>
+    <script>
+      (async () => {
+        const box = document.querySelector("[data-box]");
+        const dash = RH.url("products/airise/dashboard.html");
+        const studio = RH.url("products/airise/trainer.html");
+        const signedOut = () => {
+          box.innerHTML = `<h2>Welcome to AiRise</h2>
+            <p>Sign in with your Rehohub account, or create one for free. The same account works for AiPay, AiMove and GreenFed.</p>
+            <a class="btn btn--navy" href="${RH.esc(RH.loginUrl(dash))}">Sign in</a>
+            <a class="btn btn--gold" href="${RH.esc(RH.url("account/register.html?product=airise&role=customer"))}">Create a free learner account</a>
+            <div class="or">Are you a trainer or facilitator?</div>
+            <a class="btn btn--line" href="${RH.esc(RH.url("account/register.html?product=airise&role=trainer"))}">Teach on AiRise</a>
+            <a class="btn btn--line" href="${RH.esc(RH.url("account/register.html?product=airise&role=employer"))}">Hire from AiRise</a>
+            <p class="links">New to AiRise? <a href="../../services/rheti/index.html">See the programme</a></p>`;
+        };
+        let s;
+        try {
+          s = await RH.session(true);
+        } catch (e) {
+          signedOut();
+          box.insertAdjacentHTML("afterbegin", `<div class="note">${RH.esc(e.message)}</div>`);
+          return;
+        }
+        if (!s.user) return signedOut();
+        const roles = RH.rolesIn(s.user, "airise");
+        if (roles.includes("customer") || roles.includes("admin")) return location.replace(dash);
+        if (roles.includes("trainer")) return location.replace(studio);
+        if (roles.includes("employer")) return location.replace(RH.url("products/airise/talent.html"));
+        const pending = RH.memberships(s.user, "airise").find((m) => m.status === "pending");
+        box.innerHTML = `<h2>Hello, ${RH.esc(s.user.full_name.split(" ")[0])}</h2>
+          ${
+            pending
+              ? `<div class="note">Your AiRise ${RH.esc((RH.ROLE_LABEL["airise:" + pending.role] || pending.role).toLowerCase())} application is being reviewed. We'll email ${RH.esc(s.user.email)} when it's approved.</div>
+                 <a class="btn btn--gold" href="${RH.esc(RH.url("account/index.html#apply=airise:customer"))}">Start learning while you wait</a>`
+              : `<p>AiRise isn't on your account yet. Add it in one click: learner access is free and instant.</p>
+                 <a class="btn btn--gold" href="${RH.esc(RH.url("account/index.html#apply=airise:customer"))}">Add AiRise to my account</a>`
+          }
+          <a class="btn btn--line" href="${RH.esc(RH.url("account/index.html"))}">My account</a>
+          <p class="links"><a href="#" onclick="RH.logout(location.href); return false;">Sign out</a></p>`;
+      })();
+    </script>
+  </body>
+</html>

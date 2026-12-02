@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AiRise</string>
+    <string name="title_activity_main">AiRise</string>
+    <string name="package_name">com.rehohub.airise</string>
+    <string name="custom_url_scheme">com.rehohub.airise</string>
+</resources>

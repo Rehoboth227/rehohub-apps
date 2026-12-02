@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehohub.greenfed",
+  "appName": "GreenFed",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FFFFFF"
+  },
+  "ios": {
+    "backgroundColor": "#FFFFFF",
+    "contentInset": "never"
+  },
+  "plugins": {}
+}

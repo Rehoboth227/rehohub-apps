@@ -1,0 +1,46 @@
+{
+  "api": "https://rehohub.com/api/",
+  "site": "https://rehohub.com/",
+  "apps": {
+    "suite": {
+      "appId": "com.rehohub.suite",
+      "name": "Rehohub Suite",
+      "start": "home.html",
+      "products": ["aipay", "aimove", "greenfed", "airise"],
+      "color": "#1760BA",
+      "background": "#FFFFFF"
+    },
+    "aipay": {
+      "appId": "com.rehohub.aipay",
+      "name": "AiPay",
+      "start": "products/aipay.html",
+      "products": ["aipay"],
+      "color": "#1760BA",
+      "background": "#FFFFFF"
+    },
+    "aimove": {
+      "appId": "com.rehohub.aimove",
+      "name": "AiMove",
+      "start": "products/aimove.html",
+      "products": ["aimove"],
+      "color": "#0256FF",
+      "background": "#FFFFFF"
+    },
+    "greenfed": {
+      "appId": "com.rehohub.greenfed",
+      "name": "GreenFed",
+      "start": "products/greenfed.html",
+      "products": ["greenfed"],
+      "color": "#0B5B2E",
+      "background": "#FFFFFF"
+    },
+    "airise": {
+      "appId": "com.rehohub.airise",
+      "name": "AiRise",
+      "start": "products/airise/dashboard.html",
+      "products": ["airise"],
+      "color": "#0B1B36",
+      "background": "#FFFFFF"
+    }
+  }
+}

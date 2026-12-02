@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehohub.airise",
+  "appName": "AiRise",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FFFFFF"
+  },
+  "ios": {
+    "backgroundColor": "#FFFFFF",
+    "contentInset": "never"
+  },
+  "plugins": {}
+}

@@ -57,7 +57,7 @@ Every time the screens change: `npm run build -- <app>`, then `npx cap sync` in 
 
 To change an app's icon or splash screen, replace the pictures in `apps/<name>/assets/` (icon-only.png 1024×1024,
 icon-foreground.png and icon-background.png for Android, splash.png 2732×2732) and run
-`npx capacitor-assets generate --android --ios` in that app's folder.
+`npm run icons` in that app's folder (it fetches the icon tool just for that run).
 
 ## Before the first store release
 

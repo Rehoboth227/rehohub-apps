@@ -7,7 +7,7 @@
     "sync": "npx cap sync",
     "android": "npx cap open android",
     "ios": "npx cap open ios",
-    "icons": "npx capacitor-assets generate"
+    "icons": "npx -y @capacitor/assets generate --android --ios"
   },
   "dependencies": {
     "@capacitor/core": "^9.0.0",

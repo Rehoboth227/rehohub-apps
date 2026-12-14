@@ -1,7 +1,5 @@
 # Rehohub apps
 
-_Last updated: 14 December 2026, 11:03 WAT_
-
 Rehohub Suite and the AiPay, AiMove, GreenFed and AiRise apps for Android and iPhone, built with
 [Capacitor](https://capacitorjs.com). Like Microsoft 365 on phones, each product is its own app, and **Rehohub Suite**
 holds all four. All five use the same Rehohub account and the same server (`https://rehohub.com/api/`), so
